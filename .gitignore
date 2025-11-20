@@ -1,0 +1,27 @@
+## Maven / Java
+target/
+*.log
+
+## Eclipse
+.classpath
+.project
+.settings/
+
+## IntelliJ
+.idea/
+*.iml
+
+## VS Code
+.vscode/
+
+## Mac
+.DS_Store
+
+## Windows
+Thumbs.db
+
+## Maven wrapper
+.mvn/wrapper/maven-wrapper.jar
+
+## Others
+*.class
